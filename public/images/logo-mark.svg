@@ -1,0 +1,27 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="brandGradient" x1="92" y1="382" x2="420" y2="110" gradientUnits="userSpaceOnUse">
+<stop stop-color="#10B981"/>
+<stop offset="1" stop-color="#38BDF8"/>
+</linearGradient>
+<filter id="glow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feGaussianBlur stdDeviation="20" result="blur"/>
+<feMerge>
+<feMergeNode in="blur"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
+<g filter="url(#glow)">
+<path d="M116 386C153 386 192 386 229 386C282 386 309 361 309 325C309 289 283 270 229 257L183 246C160 240 147 230 147 214C147 193 164 180 197 180H312L350 140H191C129 140 95 168 95 220C95 264 126 288 181 300L227 311C248 316 257 325 257 339C257 358 240 366 207 366H78L38 406L116 386Z" fill="url(#brandGradient)"/>
+<path d="M316 140H402C442 140 468 165 468 204C468 232 453 253 426 264C458 275 476 300 476 335C476 382 443 406 386 406H228L270 366H382C410 366 423 355 423 333C423 311 408 301 381 301H311L348 264H376C401 264 414 253 414 232C414 213 402 200 379 200H279L316 140Z" fill="url(#brandGradient)"/>
+<path d="M126 392L388 110" stroke="url(#brandGradient)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 110H436V181" stroke="url(#brandGradient)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 107V73" stroke="url(#brandGradient)" stroke-width="16" stroke-linecap="round"/>
+<path d="M365 94V49" stroke="url(#brandGradient)" stroke-width="16" stroke-linecap="round"/>
+<path d="M401 82V28" stroke="url(#brandGradient)" stroke-width="16" stroke-linecap="round"/>
+<path d="M225 292L194 269L225 246" stroke="url(#brandGradient)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M287 292L318 269L287 246" stroke="url(#brandGradient)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M247 304L265 234" stroke="url(#brandGradient)" stroke-width="14" stroke-linecap="round"/>
+</g>
+</svg>

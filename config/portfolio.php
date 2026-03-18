@@ -1,0 +1,157 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'name' => 'Shadab Belim',
+    'role' => 'Full Stack Developer',
+    'intro' => 'I build scalable web apps and clean user experiences, blending backend rigor with elegant frontends.',
+    'objective' => 'To contribute to meaningful products by shipping high-quality, user-centered software with measurable impact.',
+    'about_description' => 'I aim to contribute to meaningful and impactful products by developing high-quality, user-centered software solutions. I am passionate about building reliable, scalable, and efficient applications that solve real-world problems. My goal is to continuously improve my technical skills, collaborate with talented teams, and deliver software that creates measurable value for users and businesses.',
+    'profile_image' => '/images/profile.png',
+    'site_logo' => '/images/sb_logo_svg.svg',
+    'site_logo_alt' => 'Shadab Belim logo',
+    'resume_url' => '/resume.pdf',
+    'meta' => [
+        'title' => 'Shadab Belim | Full Stack Developer',
+        'description' => 'Shadab Belim is a Full Stack Developer specializing in Laravel, PHP, and modern web apps.',
+        'keywords' => 'Laravel developer, PHP developer, Full Stack Developer, React, MySQL',
+        'image' => '/images/sb_logo.jpg',
+        'favicon' => '/images/logo-mark.svg',
+    ],
+    'nav' => [
+        ['label' => 'About', 'href' => '#about'],
+        ['label' => 'Experience', 'href' => '#experience'],
+        ['label' => 'Skills', 'href' => '#skills'],
+        ['label' => 'Projects', 'href' => '#projects'],
+        ['label' => 'Contact', 'href' => '#contact'],
+    ],
+    'hero' => [
+        'label' => 'Portfolio',
+        'cta_primary' => 'Download Resume',
+        'cta_secondary' => 'Contact Me',
+        'cta_secondary_url' => '#contact',
+        'hire_me_label' => 'Hire Me',
+        'hire_me_url' => '#contact',
+        'highlights' => [
+            ['label' => 'Focus', 'value' => 'Backend + UX'],
+            ['label' => 'Stack', 'value' => 'Python • Laravel • PHP • Django'],
+        ],
+    ],
+    'about' => [
+        'label' => 'About Me',
+        'heading' => 'Building reliable, human-centered software.',
+        'description' => 'I am a full stack developer with a focus on clean architecture, performance, and delightful interfaces. I enjoy turning complex problems into reliable products that scale.',
+        'objective_heading' => 'Career Objective',
+    ],
+    'education' => [
+        'heading' => 'Education',
+        'degree' => 'MCA',
+        'college' => 'Acropolis Institute of Technology Indore',
+        'year' => '2025',
+        'cgpa' => '7.9/10',
+        'score_label' => 'CGPA Score',
+        'secondary_degree' => 'B.Sc (PCM)',
+        'secondary_college' => 'Vikram University',
+        'secondary_year' => '2022',
+        'secondary_score' => '78.97%',
+        'secondary_score_label' => 'Academic Score',
+    ],
+    'experience' => [
+        'label' => 'Experience',
+        'heading' => 'Where I have delivered impact',
+        'snapshot_label' => 'Snapshot',
+        'snapshot_cta_label' => 'View Project →',
+        'items' => [
+            [
+                'company' => 'Exaalgia',
+                'role' => 'Senior Software Engineer',
+                'duration' => 'Feb 2025 - Present',
+                'responsibilities' => [
+                    'Built Laravel modules for admin dashboards and CRM workflows.',
+                    'Integrated REST APIs and optimized MySQL queries for performance.',
+                    'Collaborated with designers to deliver accessible UI components.',
+                ],
+            ],
+            [
+                'company' => 'ABS Softech',
+                'role' => 'Python Backend Developer',
+                'duration' => 'Jan 2024 - Jan 2025',
+                'responsibilities' => [
+                    'Worked on Python backend development for business workflows and internal tools.',
+                    'Built and maintained APIs, backend logic, and database operations.',
+                    'Debugged production issues and improved reliability across server-side features.',
+                ],
+            ],
+            [
+                'company' => 'ABS Softech',
+                'role' => 'Intern',
+                'duration' => '6 Months Internship',
+                'responsibilities' => [
+                    'Supported the development team during internship with backend and testing tasks.',
+                    'Learned real project workflows, debugging, and code maintenance practices.',
+                    'Contributed to small Python development tasks before moving into a backend role.',
+                ],
+            ],
+        ],
+    ],
+    'skills' => [
+        'label' => 'Skills',
+        'heading' => 'My technical toolkit',
+        'items' => [
+            ['name' => 'Python', 'level' => 90],
+            ['name' => 'Laravel', 'level' => 90],
+            ['name' => 'PHP', 'level' => 88],
+            ['name' => 'JavaScript', 'level' => 85],
+            ['name' => 'React', 'level' => 80],
+            ['name' => 'Django', 'level' => 72],
+            ['name' => 'MySQL', 'level' => 84],
+        ],
+    ],
+    'projects' => [
+        'label' => 'Projects',
+        'heading' => 'Selected work',
+        'cta_label' => 'GitHub / Live Link →',
+        'items' => [
+            [
+                'title' => 'FindBestFirms',
+                'description' => 'A discovery platform that helps users compare and shortlist service providers using smart filters and verified reviews.',
+                'tech' => ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'Tailwind CSS', 'Bootstrap', 'Firebase', 'Stripe', 'PayPal', 'Razorpay', 'Livewire', 'OpenAI'],
+                'image' => '/images/findbestfirms.png',
+                'link' => 'https://findbestfirms.com/',
+                'featured' => true,
+            ],
+            [
+                'title' => 'AIBMS (AI-Based Business Management System)',
+                'description' => 'An AI-powered business management platform for handling operations, analytics, and automated decision support with smart dashboards.',
+                'tech' => ['Python', 'Django', 'React', 'MySQL', 'OpenAI', 'ChatGPT', 'JavaScript'],
+                'link' => 'https://github.com/Hazim72/AI_Marketing',
+                'featured' => false,
+            ],
+            [
+                'title' => 'Saint Umar Academy Website',
+                'description' => 'A complete educational institute website with admission forms, course details, announcements, and responsive UI for students and parents.',
+                'tech' => ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
+                'image' => '/images/saintumaracedmy.png',
+                'link' => 'https://stumaracademy.com/',
+                'featured' => false,
+            ],
+        ],
+    ],
+    'contact' => [
+        'label' => 'Contact',
+        'heading' => "Let's build something together",
+        'description' => 'Have a project in mind or want to collaborate? Drop a message and I will get back quickly.',
+        'email' => 'shadabbelim008@gmail.com',
+        'phone' => '+91 8827976129',
+        'location' => 'Indore, India',
+        'socials' => [
+            ['label' => 'GitHub', 'url' => 'https://github.com/Shadabbelim2'],
+            ['label' => 'LinkedIn', 'url' => 'https://www.linkedin.com/in/shadabbelim/'],
+            ['label' => 'Email', 'url' => 'mailto:shadabbelim008@gmail.com'],
+        ],
+    ],
+    'footer' => [
+        'text' => 'Full Stack Software Engineer',
+    ],
+];

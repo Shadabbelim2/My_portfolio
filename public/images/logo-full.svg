@@ -1,0 +1,22 @@
+<svg width="1400" height="520" viewBox="0 0 1400 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="brandGradient" x1="280" y1="396" x2="1010" y2="96" gradientUnits="userSpaceOnUse">
+<stop stop-color="#10B981"/>
+<stop offset="1" stop-color="#38BDF8"/>
+</linearGradient>
+</defs>
+<g>
+<path d="M291 292C339 292 390 292 438 292C507 292 543 260 543 215C543 169 509 145 438 129L378 115C349 107 332 95 332 74C332 47 354 31 397 31H549L596 -19H389C307 -19 261 19 261 84C261 139 302 170 375 185L435 198C462 205 474 216 474 234C474 258 451 268 406 268H237L186 316L291 292Z" transform="translate(0 82)" fill="url(#brandGradient)"/>
+<path d="M554 113H668C722 113 758 148 758 199C758 235 737 262 700 276C744 291 769 324 769 369C769 429 724 460 647 460H434L488 408H642C680 408 698 394 698 365C698 337 679 324 642 324H547L594 276H635C669 276 687 262 687 238C687 213 670 198 638 198H506L554 113Z" transform="translate(226 54)" fill="url(#brandGradient)"/>
+<path d="M360 392L835 61" stroke="url(#brandGradient)" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M779 76H884V180" stroke="url(#brandGradient)" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M714 82V31" stroke="url(#brandGradient)" stroke-width="22" stroke-linecap="round"/>
+<path d="M768 66V-2" stroke="url(#brandGradient)" stroke-width="22" stroke-linecap="round"/>
+<path d="M822 48V-38" stroke="url(#brandGradient)" stroke-width="22" stroke-linecap="round"/>
+<path d="M511 273L464 239L511 205" stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M605 273L652 239L605 205" stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M544 291L572 188" stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round"/>
+</g>
+<text x="700" y="424" text-anchor="middle" fill="url(#brandGradient)" font-size="110" font-weight="800" font-family="Sora, Arial, sans-serif" letter-spacing="6">SHADAB BELIM</text>
+<text x="700" y="485" text-anchor="middle" fill="url(#brandGradient)" font-size="44" font-weight="600" font-family="Manrope, Arial, sans-serif" letter-spacing="4">WEB PROFESSIONAL &amp; TECH ENTREPRENEUR</text>
+</svg>
